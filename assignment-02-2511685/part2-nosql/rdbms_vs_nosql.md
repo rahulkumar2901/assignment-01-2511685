@@ -1,0 +1,9 @@
+## Database Recommendation
+
+In my opinion, MySQL would be a better choice for a healthcare startup building a patient management system. This is because healthcare data like patient records, treatments, and diagnoses is very sensitive and needs to be accurate at all times. MySQL follows ACID (Atomicity, Consistency, Isolation, Durability) properties , which help in maintaining data consistency and reliability, even if something goes wrong during transactions. This is very important in healthcare, since even small data errors can create serious problems. According to the CAP theorem also, MySQL-based systems typically prioritize Consistency and Partition Tolerance over Availability, which is appropriate for such use cases.
+
+On the other hand, MongoDB follows BASE principles (Basically Available, Soft state, Eventually consistent), and is more flexible and scalable. It works well when dealing with large amounts of unstructured or changing data. However, it does not guarantee strong consistency like MySQL, so it may not be the best choice for handling critical patient data directly.
+
+If the company also wants to build a fraud detection module, then MongoDB can be used along with MySQL. Fraud detection usually involves large datasets, logs, and real-time processing, where flexibility and speed are more important than strict consistency. In such a case, MySQL can handle the core patient data, and MongoDB can be used for analysis and fraud detection.
+
+So overall, MySQL should be used as the main database, while MongoDB can be added later as a supporting system for analytics and advanced features.
