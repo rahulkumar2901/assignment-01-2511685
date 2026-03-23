@@ -1,0 +1,7 @@
+## Architecture Recommendation
+
+In my opinion, a Data Lakehouse would be the best choice for this food delivery startup. This is because the company is dealing with different types of data like GPS logs, customer reviews, payment transactions, and images. A traditional data warehouse is mainly designed for structured data, so it may not handle unstructured data like text and images efficiently. On the other hand, a data lake can store all types of data, but it lacks strong structure and performance for analytics.
+
+A Data Lakehouse combines the advantages of both Data Lake and Data Warehouse. First, it can store all types of data (structured, semi-structured, and unstructured) in one place. This is important because the startup is handling a mix of logs, text, and images. Second, it supports better data management and query performance compared to a basic data lake, which is useful for analytics and reporting. Third, it allows real-time and batch processing, which is important for applications like tracking deliveries and analyzing customer feedback.
+
+Overall, a Data Lakehouse provides flexibility, scalability, and better performance, making it the most suitable architecture for a fast-growing startup with diverse data needs.
